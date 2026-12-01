@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>Política de privacidade da extensão GabineteCW</h1>
-  <p class="data">Vigente a partir de 30 de novembro de 2026 · versão 0.5.351 da extensão</p>
+  <p class="data">Vigente a partir de 1º de dezembro de 2026 · versão 0.5.386 da extensão</p>
 
   <p>A extensão GabineteCW é uma área de trabalho para gabinetes criminais do Tribunal de Justiça de Santa Catarina: calculadora e editor de dosimetria da pena, prescrição, pauta e conferência de audiências, minutas de sentenças e termos (inclusive no próprio editor de minutas do eProc), Meta/RCM e ponto da equipe. Esta política explica quais dados a extensão acessa, onde eles ficam e por quanto tempo.</p>
 
@@ -99,7 +99,8 @@
     <li><code>contextMenus</code>: criar os itens "Atualizar extensão", "Ativa no eProc" e "Suporte" no menu do botão direito sobre o ícone da extensão. Não lê páginas nem envia dados.</li>
     <li><code>sidePanel</code>: exibir a extensão no painel lateral do navegador.</li>
     <li><code>alarms</code>: pedir ao navegador, a cada 4 horas, que procure uma versão nova da extensão. Não envia dados.</li>
-    <li><code>storage</code>: guardar localmente as preferências, os dados dos módulos e a chave de dados do gabinete.</li>
+    <li><code>storage</code>: guardar localmente as preferências e os dados dos módulos.</li>
+    <li><code>unlimitedStorage</code>: manter no banco local da própria extensão (IndexedDB) o acesso ao gabinete e uma cópia cifrada e temporária do que já foi lido do processo, para não ler tudo de novo. Sem essa permissão, o navegador pode apagar esses dados quando o disco enche ou a cota acaba. Não dá acesso a sites nem a arquivos do computador.</li>
     <li>Acesso a <code>https://eproc1g.tjsc.jus.br/*</code>: ler o processo e o Relatório de Audiências e escrever no editor de minutas, com a sessão do usuário.</li>
     <li>Acesso a <code>identitytoolkit.googleapis.com</code>, <code>securetoken.googleapis.com</code>, <code>firestore.googleapis.com</code> e <code>southamerica-east1-gabinete-cw.cloudfunctions.net</code>: autenticação anônima e cópia cifrada do gabinete.</li>
     <li>Acesso opcional a <code>https://calendar.google.com/*</code> e <code>https://app.tjsc.jus.br/*</code>: pedido só quando a pessoa liga o Google Agenda ou a Biblioteca de Prompts do TJSC, como descrito em Compartilhamento. Além desses e da Open-Meteo, nenhum outro site é acessado.</li>
